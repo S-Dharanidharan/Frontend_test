@@ -1,0 +1,16 @@
+module enstein
+Main 1.0 Main.qml
+HomeWindow 1.0 Pages/HomeWindow.qml
+ExcelTable 1.0 Pages/ExcelTable.qml
+PathBuilder 1.0 Pages/PathBuilder.qml
+MotionControl 1.0 Pages/MotionControl.qml
+HeaderLayout 1.0 Pages/HeaderLayout.qml
+KeyboardHandler 1.0 Pages/KeyboardHandler.qml
+SerialMonitor 1.0 Pages/SerialMonitor.qml
+IOSetup 1.0 Pages/IOSetup.qml
+CustomButton 1.0 Pages/CustomButton.qml
+CustomNumericInput 1.0 Pages/CustomNumericInput.qml
+CustomSpeedInput 1.0 Pages/CustomSpeedInput.qml
+SpeedSlider 1.0 Pages/SpeedSlider.qml
+FileUtils 1.0 Pages/FileUtils.qml
+CustomPathSelector 1.0 Pages/CustomPathSelector.qml

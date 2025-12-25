@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RCC>
+    <qresource prefix="/qml">
+        <file>Main_Simple.qml</file>
+        <file>Pages/HomeWindow.qml</file>
+        <file>Pages/MotionControl.qml</file>
+        <file>Pages/CustomSpeedInput.qml</file>
+        <file>Pages/CustomPathSelector.qml</file>
+        <file>Pages/ExcelTable.qml</file>
+        <file>Pages/HeaderLayout.qml</file>
+        <file>Pages/StatusViewDialog.qml</file>
+        <file>Pages/FileUtils.qml</file>
+    </qresource>
+</RCC>

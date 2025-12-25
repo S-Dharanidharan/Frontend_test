@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RCC>
+    <qresource prefix="/qml">
+        <file>Main.qml</file>
+        <file>Main_Simple.qml</file>
+        <file>Pages/HomeWindow.qml</file>
+        <file>Pages/MotionControl.qml</file>
+        <file>Pages/CustomSpeedInput.qml</file>
+        <file>Pages/CustomPathSelector.qml</file>
+        <file>Pages/ExcelTable.qml</file>
+        <file>Pages/HeaderLayout.qml</file>
+        <file>Pages/StatusViewDialog.qml</file>
+        <file>Pages/FileUtils.qml</file>
+        <file>Pages/CustomButton.qml</file>
+        <file>Pages/CustomNumericInput.qml</file>
+        <file>Pages/EnsteinStyleSheet.qml</file>
+        <file>Pages/KeyboardHandler.qml</file>
+        <file>Pages/IOSetup.qml</file>
+        <file>Pages/PathBuilder.qml</file>
+        <file>Pages/SerialMonitor.qml</file>
+        <file>Pages/SpeedSlider.qml</file>
+        <file>qrc/EnsteinLogo.png</file>
+        <file>qrc/EnsteinSplash.png</file>
+        <file>qrc/Logo.gif</file>
+    </qresource>
+</RCC>
